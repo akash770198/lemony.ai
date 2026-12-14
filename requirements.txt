@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+websockets>=14
+httpx
+litellm
+python-dotenv
+edge-tts
+tzdata
